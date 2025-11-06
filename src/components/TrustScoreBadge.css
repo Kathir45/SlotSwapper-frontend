@@ -1,0 +1,82 @@
+.trust-score-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.trust-score-badge-small {
+  font-size: 0.75rem;
+}
+
+.trust-score-badge-small .trust-score-circle {
+  width: 50px;
+  height: 50px;
+}
+
+.trust-score-badge-medium {
+  font-size: 1rem;
+}
+
+.trust-score-badge-medium .trust-score-circle {
+  width: 80px;
+  height: 80px;
+}
+
+.trust-score-badge-large {
+  font-size: 1.25rem;
+}
+
+.trust-score-badge-large .trust-score-circle {
+  width: 120px;
+  height: 120px;
+}
+
+.trust-score-circle {
+  position: relative;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.trust-score-inner {
+  position: absolute;
+  width: calc(100% - 8px);
+  height: calc(100% - 8px);
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+.trust-score-icon {
+  font-size: 1.2em;
+  line-height: 1;
+}
+
+.trust-score-value {
+  font-weight: bold;
+  font-size: 1.3em;
+  line-height: 1;
+  color: #1f2937;
+}
+
+.trust-score-label {
+  text-align: center;
+}
+
+.trust-score-level {
+  font-weight: 600;
+  font-size: 0.9em;
+}
+
+/* Hover effect */
+.trust-score-badge:hover .trust-score-circle {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
